@@ -1,0 +1,6 @@
+@ELECTIVE_H1_BSIT_32E3_RodriguezYuan_HostAddress = http://localhost:5266
+
+GET {{ELECTIVE_H1_BSIT_32E3_RodriguezYuan_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

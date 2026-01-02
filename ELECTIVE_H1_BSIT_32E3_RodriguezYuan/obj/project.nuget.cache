@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "3hiYJaVtGSE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Jasper\\source\\repos\\NewYearResolution\\ELECTIVE_H1_BSIT_32E3_RodriguezYuan\\ELECTIVE_H1_BSIT_32E3_RodriguezYuan.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Jasper\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.7\\microsoft.aspnetcore.openapi.9.0.7.nupkg.sha512",
+    "C:\\Users\\Jasper\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
